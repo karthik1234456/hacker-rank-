@@ -1,0 +1,26 @@
+# Environment & secret files
+.env
+*.env
+.env.*
+*.key
+*.pem
+secrets.*
+
+# Python bytecode, caches & virtual environments
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+.venv/
+venv/
+
+# Agent runtime caches & run artifacts
+runs/cache/
+code/runs/
+code/cache/*
+!code/cache/media_catalog.json
+
+# Challenge dataset & media (unmodified from challenge repo)
+dataset/
+media/
